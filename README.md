@@ -17,8 +17,6 @@
 
 - **[Invokeable](https://invokeable.com)**: runs real tasks through your product as an agent would, checks what actually changed, and shows you exactly where it broke.
 - **[Doorman](https://usedoorman.app)**: my agents kept throwing windows in front of me while I typed, so I made a Mac app that puts mine back.
-- **[Hush](https://github.com/OgnjenAdzic28/hush)**: the fastest computer use for AI agents. Drives any desktop app in the background, 178 ms per action.
-- **[gnt.ai](https://github.com/gnt-ai/gnt)**: core contributor. Governance for AI agents: versioned policies, PR approval, and runtime checks over MCP.
 
 ### `~/before`
 
@@ -28,10 +26,11 @@
 
 ### `~/open-source`
 
+- **[Hush](https://github.com/OgnjenAdzic28/hush)**: the fastest computer use for AI agents. Drives any desktop app in the background, 178 ms per action.
+- **[gnt](https://github.com/gnt-ai/gnt)**: core contributor. A git-native rules layer for AI agents: every rule is a file, reviewed and merged like code.
+- [Agent Workflow Benchmark](https://github.com/OgnjenAdzic28/agent-workflow-benchmark): a benchmark for agents doing real chores across email, calendar, tasks, memory and approvals
 - [Maritime Perception MVP](https://github.com/OgnjenAdzic28/maritime-perception-mvp): water, sky, and obstacle segmentation with vessel tracking and radar demos
 - [Autonomous Perception Lab](https://github.com/OgnjenAdzic28/autonomous-perception-lab): KITTI verification, YOLO detection, sparse LiDAR depth, tracking, and BEV replay
-- [Agent Workflow Benchmark](https://github.com/OgnjenAdzic28/agent-workflow-benchmark): a benchmark suite for agents working across email, calendar, tasks, memory, and approvals
-- [FIFA Momentum Tracker](https://github.com/OgnjenAdzic28/fifa-momentum-tracker): computer vision for spotting momentum shifts and substitution timing in FIFA
 
 ### `~/writing`
 
