@@ -1,0 +1,29 @@
+#!/bin/sh
+set -eu
+python3 - <<'PY'
+from pathlib import Path
+import json
+import subprocess
+import sys
+import tempfile
+import xml.etree.ElementTree as ET
+
+ET.parse("assets/terminal.svg")
+readme = Path("README.md").read_text()
+script = Path(".github/writing.py").resolve()
+posts = [{"slug": f"post-{i}", "title": f"Post [{i}]"} for i in range(3)]
+with tempfile.TemporaryDirectory() as folder:
+    path = Path(folder) / "README.md"
+    path.write_text(readme)
+    def refresh(recent):
+        return subprocess.run([sys.executable, script], cwd=folder, text=True,
+                              input=json.dumps({"recent": recent}), capture_output=True)
+
+    refresh(posts).check_returncode()
+    updated = path.read_text()
+    assert all(f"/writing/post-{i})" in updated for i in range(3))
+    refresh(posts).check_returncode()
+    assert path.read_text() == updated
+    assert refresh(posts[:1]).returncode != 0
+    assert path.read_text() == updated
+PY

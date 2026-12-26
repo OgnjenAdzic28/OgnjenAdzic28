@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://ognjenadzic.com">
-    <img src="./assets/terminal.svg" width="100%" alt="Ognjen Adzic, coding since 12. Building Invokeable, shipping Doorman and Hush, core contributor to gnt.ai. Before that: ArchiStella, PennyOne and Pingless.">
+    <img src="./assets/terminal.svg" width="100%" alt="Ognjen Adzic. Founder, developer, allegedly a writer. Coding since 12. I'm building ArchiStella and Invokeable. I built Hush and Doorman, contribute to gnt.ai, and co-founded PennyOne and Pingless.">
   </a>
 </p>
 
@@ -15,23 +15,28 @@
 
 ### `~/now`
 
-- **[Invokeable](https://invokeable.com)**: runs real tasks through your product as an agent would, checks what actually changed, and shows you exactly where it broke.
-- **[Doorman](https://usedoorman.app)**: my agents kept throwing windows in front of me while I typed, so I made a Mac app that puts mine back.
+I'm building [**ArchiStella**](https://archistella.app). A crew member can send a photo of a broken part at sea. We find suppliers who can get a replacement to the ship in time, then check the invoice against what arrived. [Try the demo](https://archistella.app/demo).
+
+I built the first version on WordPress when I was 13. It grew to 60 shipping companies and 150+ suppliers before we shut it down. This time around, we charge shipowners per ship so suppliers can join for free.
+
+I'm also building [**Invokeable**](https://invokeable.com). It gives an agent a task in your product, then checks what actually changed.
+
+- [**Hush**](https://github.com/OgnjenAdzic28/hush) lets my agents use desktop apps in the background while I keep working.
+- [**Doorman**](https://usedoorman.app) gives me back keyboard focus when an agent opens a window while I'm typing.
+- [**gnt**](https://github.com/gnt-ai/gnt) checks agent actions against rules you review in Git. I'm a core contributor.
+
+I also won $5,000 for [second place at Horowitz Andreessen Academy’s SideQuest Sundays W26](https://www.linkedin.com/feed/update/urn:li:share:7541515555044933632/).
 
 ### `~/before`
 
-- **ArchiStella**: B2B marketplace for maritime procurement. 60 shipping companies, 150+ suppliers and 50,000+ products in beta. Techstars Chicago finalist.
-- **PennyOne**: AI assistant for email and scheduling, with Gmail, Calendar, Slack, Notion and more.
-- **Pingless**: agency building web, SaaS and AI apps that actually work.
-
-### `~/open-source`
-
-- **[Hush](https://github.com/OgnjenAdzic28/hush)**: the fastest computer use for AI agents. Drives any desktop app in the background, 178 ms per action.
-- **[gnt](https://github.com/gnt-ai/gnt)**: core contributor. A git-native rules layer for AI agents: every rule is a file, reviewed and merged like code.
-- [Agent Workflow Benchmark](https://github.com/OgnjenAdzic28/agent-workflow-benchmark): a benchmark for agents doing real chores across email, calendar, tasks, memory and approvals
-- [Maritime Perception MVP](https://github.com/OgnjenAdzic28/maritime-perception-mvp): water, sky, and obstacle segmentation with vessel tracking and radar demos
-- [Autonomous Perception Lab](https://github.com/OgnjenAdzic28/autonomous-perception-lab): KITTI verification, YOLO detection, sparse LiDAR depth, tracking, and BEV replay
+Between versions of ArchiStella, I co-founded **PennyOne**, an email and scheduling assistant, and **Pingless**, a web agency.
 
 ### `~/writing`
 
-I write about problems that keep bothering me until I can explain them without hand-waving. Mostly AI, SWE, and whatever I'm learning at the time. [Read on my site](https://ognjenadzic.com/writing) or [Substack](https://ognjenadzic.substack.com).
+<!-- writing:start -->
+- [I built the fastest computer use for AI agents. One action takes 178 ms.](https://ognjenadzic.com/writing/fastest-computer-use-for-ai-agents)
+- [Agents should work behind you, not in front of you](https://ognjenadzic.com/writing/stop-agents-stealing-focus-mac)
+- [Your next business website should leave PHP behind](https://ognjenadzic.com/writing/php2shell-replace-php-wordpress-business-website)
+<!-- writing:end -->
+
+[All posts](https://ognjenadzic.com/writing) · [Substack](https://ognjenadzic.substack.com)
